@@ -1,0 +1,6 @@
+id=InformationsSupBatterie
+name=Informations Batterie Supplémentaires
+version=1
+versionCode=1
+author=Benj2557
+description=Informations de batterie supplémentaires (Cycles de charge, Santé actuelle, Dates d'utilisation) basé sur le floating_feature.xml du firmware One UI 5.1 du Galaxy S23+
