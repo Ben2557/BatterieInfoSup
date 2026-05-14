@@ -1,4 +1,4 @@
-# 🔋 BatterieInfoSup
+# 🔋 Battery Info Enhanced
 
 **BatterieInfoSup** is a module that enables additional battery information in:
 
